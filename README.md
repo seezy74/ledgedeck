@@ -2,6 +2,8 @@
 
 *English · [Deutsch](README.de.md)*
 
+![LedgeDeck, a touch deck for the Corsair Xeneon Edge on Linux](docs/images/title.webp)
+
 A touch deck for the Corsair Xeneon Edge on Linux: Discord mic, media, apps and Home Assistant.
 The Edge is a wide, flat touch monitor. The deck is made for Hyprland, and always one tap away.
 
@@ -324,3 +326,6 @@ LedgeDeck is available under the [MIT license](LICENSE).
 Most icons in the pictures on this page are from the
 [Adwaita icon theme](https://gitlab.gnome.org/GNOME/adwaita-icon-theme) of the GNOME project (CC BY-SA 3.0). They are
 not part of LedgeDeck, which shows the icons of the theme you use.
+
+The title picture is an illustration. The logos of Linux, Hyprland and Rust in it belong to their owners, who have
+nothing to do with LedgeDeck.

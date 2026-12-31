@@ -2,6 +2,8 @@
 
 *[English](README.md) · Deutsch*
 
+![LedgeDeck, ein Touch-Deck für den Corsair Xeneon Edge unter Linux](docs/images/title.webp)
+
 Ein Touch-Deck für den Corsair Xeneon Edge unter Linux: Discord-Mikro, Medien, Programme und Home Assistant.
 Der Edge ist ein breiter, flacher Touch-Monitor. Das Deck ist für Hyprland gemacht und immer nur einen Tipp entfernt.
 
@@ -330,3 +332,6 @@ LedgeDeck steht unter der [MIT-Lizenz](LICENSE).
 Die meisten Symbole in den Bildern auf dieser Seite stammen aus dem
 [Symbolthema Adwaita](https://gitlab.gnome.org/GNOME/adwaita-icon-theme) des GNOME-Projekts (CC BY-SA 3.0). Sie sind
 kein Teil von LedgeDeck, das die Symbole deines eigenen Themas zeigt.
+
+Das Titelbild ist eine Illustration. Die Logos von Linux, Hyprland und Rust darin gehören ihren Inhabern, die mit
+LedgeDeck nichts zu tun haben.
