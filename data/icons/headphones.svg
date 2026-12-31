@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <g>
+    <path d="M7 31v-5a17 17 0 0 1 34 0v5" fill="none" stroke="url(#gpa:foreground) black" stroke-width="4" stroke-linecap="round"/>
+    <rect x="5" y="27" width="11" height="16" rx="5" fill="url(#gpa:foreground) black"/>
+    <rect x="32" y="27" width="11" height="16" rx="5" fill="url(#gpa:foreground) black"/>
+  </g>
+</svg>

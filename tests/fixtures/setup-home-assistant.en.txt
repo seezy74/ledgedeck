@@ -1,0 +1,122 @@
+Connect LedgeDeck to Home Assistant
+
+The deck needs a “long-lived access token”. This is a kind of password that is only
+for the deck and that you can delete in Home Assistant at any time.
+
+It is best to first create a separate user without administrator rights under
+“Settings”, “People”, and log in as that user in your browser.
+
+  1. Open Home Assistant in your browser.
+  2. Click your profile picture at the bottom left.
+  3. Click “Security” at the top.
+  4. At the very bottom, under “Long-lived access tokens”, click “Create token” and
+     enter a name such as LedgeDeck.
+  5. Copy the token right away, it is only shown this once.
+
+With http://, all data travels through your home network unencrypted, even the token.
+
+Address, the first part of what your browser shows (for example http://192.168.1.20:8123): The address has to start with http:// or https://, for example http://192.168.1.20:8123.
+Address, the first part of what your browser shows (for example http://192.168.1.20:8123): Error: Canceled, nothing was changed.
+=====
+Connect LedgeDeck to Home Assistant
+
+The deck needs a “long-lived access token”. This is a kind of password that is only
+for the deck and that you can delete in Home Assistant at any time.
+
+It is best to first create a separate user without administrator rights under
+“Settings”, “People”, and log in as that user in your browser.
+
+  1. Open Home Assistant in your browser.
+  2. Click your profile picture at the bottom left.
+  3. Click “Security” at the top.
+  4. At the very bottom, under “Long-lived access tokens”, click “Create token” and
+     enter a name such as LedgeDeck.
+  5. Copy the token right away, it is only shown this once.
+
+With http://, all data travels through your home network unencrypted, even the token.
+
+Address, the first part of what your browser shows (for example http://192.168.1.20:8123): Token for http://127.0.0.1:1 (will not be shown; paste it and press Enter): Error: Canceled, nothing was changed.
+=====
+Connect LedgeDeck to Home Assistant
+
+The deck needs a “long-lived access token”. This is a kind of password that is only
+for the deck and that you can delete in Home Assistant at any time.
+
+It is best to first create a separate user without administrator rights under
+“Settings”, “People”, and log in as that user in your browser.
+
+  1. Open Home Assistant in your browser.
+  2. Click your profile picture at the bottom left.
+  3. Click “Security” at the top.
+  4. At the very bottom, under “Long-lived access tokens”, click “Create token” and
+     enter a name such as LedgeDeck.
+  5. Copy the token right away, it is only shown this once.
+
+With http://, all data travels through your home network unencrypted, even the token.
+
+Address, the first part of what your browser shows (for example http://192.168.1.20:8123): Token for http://127.0.0.1:1 (will not be shown; paste it and press Enter): Checking the login…
+Error: Home Assistant cannot be reached. Check that it is running, that this computer is on the same network and that the address is right, including the number after the colon (usually 8123).
+=====
+Connect LedgeDeck to Home Assistant
+
+The deck needs a “long-lived access token”. This is a kind of password that is only
+for the deck and that you can delete in Home Assistant at any time.
+
+It is best to first create a separate user without administrator rights under
+“Settings”, “People”, and log in as that user in your browser.
+
+  1. Open Home Assistant in your browser.
+  2. Click your profile picture at the bottom left.
+  3. Click “Security” at the top.
+  4. At the very bottom, under “Long-lived access tokens”, click “Create token” and
+     enter a name such as LedgeDeck.
+  5. Copy the token right away, it is only shown this once.
+
+With http://, all data travels through your home network unencrypted, even the token.
+
+Address, the first part of what your browser shows (for example http://192.168.1.20:8123): Token for http://ha:8123 (will not be shown; paste it and press Enter): Checking the login…
+Error: Home Assistant rejected the token. Create a new one, copy all of it and start `ledgedeck setup home-assistant` again.
+=====
+Connect LedgeDeck to Home Assistant
+
+The deck needs a “long-lived access token”. This is a kind of password that is only
+for the deck and that you can delete in Home Assistant at any time.
+
+It is best to first create a separate user without administrator rights under
+“Settings”, “People”, and log in as that user in your browser.
+
+  1. Open Home Assistant in your browser.
+  2. Click your profile picture at the bottom left.
+  3. Click “Security” at the top.
+  4. At the very bottom, under “Long-lived access tokens”, click “Create token” and
+     enter a name such as LedgeDeck.
+  5. Copy the token right away, it is only shown this once.
+
+With http://, all data travels through your home network unencrypted, even the token.
+
+Address, the first part of what your browser shows (for example http://192.168.1.20:8123): Token for http://ha:8123 (will not be shown; paste it and press Enter): This is not a complete token. It is one long line without spaces.
+Token for http://ha:8123 (will not be shown; paste it and press Enter): Checking the login…
+
+Done. The deck can sign in to Home Assistant 2026.1.0.
+`ledgedeck ha list` shows which devices you can add to the configuration.
+-> http://ha:8123
+=====
+Connect LedgeDeck to Home Assistant
+
+The deck needs a “long-lived access token”. This is a kind of password that is only
+for the deck and that you can delete in Home Assistant at any time.
+
+It is best to first create a separate user without administrator rights under
+“Settings”, “People”, and log in as that user in your browser.
+
+  1. Open Home Assistant in your browser.
+  2. Click your profile picture at the bottom left.
+  3. Click “Security” at the top.
+  4. At the very bottom, under “Long-lived access tokens”, click “Create token” and
+     enter a name such as LedgeDeck.
+  5. Copy the token right away, it is only shown this once.
+
+With http://, all data travels through your home network unencrypted, even the token.
+
+Address (press Enter for http://ha:8123): Error: Canceled, nothing was changed.
+=====

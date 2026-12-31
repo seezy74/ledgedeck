@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- The tiles lie on the pixels of a picture of 16 pixels, as far as possible. -->
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="#16161e" stroke="#3b4261" stroke-width="4"/>
+  <g fill="#565f89">
+    <rect x="10" y="24" width="32" height="36" rx="8"/>
+    <rect x="86" y="24" width="32" height="36" rx="8"/>
+    <rect x="10" y="68" width="32" height="36" rx="8"/>
+    <rect x="48" y="68" width="32" height="36" rx="8"/>
+    <rect x="86" y="68" width="32" height="36" rx="8"/>
+  </g>
+  <rect x="48" y="24" width="32" height="36" rx="8" fill="#7aa2f7"/>
+</svg>

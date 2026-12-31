@@ -1,0 +1,780 @@
+/* The colours --background, --foreground, --accent and --alert are set by
+ * src/ui/theme.rs. Everything libadwaita draws follows from them, so what the
+ * user's gtk.css says about its colours does not count here. */
+
+:root {
+  /* The same tones as on the deck. */
+  --raised: color-mix(in srgb, var(--background) 91%, var(--foreground));
+  --outline: color-mix(in srgb, var(--background) 83%, var(--foreground));
+  /* Small text beside the rest. Still has a contrast of 5 to 1 on a card, with
+   * the colours of Tokyo Night on black. */
+  --quiet: color-mix(in srgb, var(--background) 34%, var(--foreground));
+  --dim-opacity: 66%;
+
+  --accent-bg-color: var(--accent);
+  --accent-fg-color: var(--background);
+  --accent-color: var(--accent);
+  --destructive-bg-color: var(--alert);
+  --destructive-fg-color: var(--background);
+  --destructive-color: var(--alert);
+  --error-bg-color: var(--alert);
+  --error-fg-color: var(--background);
+  --error-color: var(--alert);
+
+  --window-bg-color: var(--background);
+  --window-fg-color: var(--foreground);
+  --view-bg-color: var(--background);
+  --view-fg-color: var(--foreground);
+  --headerbar-bg-color: var(--background);
+  --headerbar-fg-color: var(--foreground);
+  --headerbar-backdrop-color: var(--background);
+  --sidebar-bg-color: var(--background);
+  --sidebar-fg-color: var(--foreground);
+  --sidebar-backdrop-color: var(--background);
+  --sidebar-border-color: var(--outline);
+  --secondary-sidebar-bg-color: var(--background);
+  --secondary-sidebar-fg-color: var(--foreground);
+  --secondary-sidebar-backdrop-color: var(--background);
+  --secondary-sidebar-border-color: var(--outline);
+  --card-bg-color: var(--raised);
+  --card-fg-color: var(--foreground);
+  --card-shade-color: var(--outline);
+  --popover-bg-color: var(--raised);
+  --popover-fg-color: var(--foreground);
+  --dialog-bg-color: var(--raised);
+  --dialog-fg-color: var(--foreground);
+}
+
+window {
+  font-family: "Adwaita Sans", "Noto Sans", sans-serif;
+}
+
+/* As calm as the rest, but in the colour of the deck. */
+.navigation-sidebar row:selected {
+  background-color: color-mix(in srgb, var(--background) 82%, var(--accent));
+}
+
+.navigation-sidebar row:selected image {
+  color: var(--accent);
+}
+
+/* Like the tiles of the deck: a border instead of a shadow. */
+.card,
+list.boxed-list,
+list.boxed-list-separate > row {
+  border: 1px solid var(--outline);
+  border-radius: 14px;
+  box-shadow: none;
+}
+
+.notice {
+  margin: 12px 24px 0;
+  padding: 16px 18px;
+  border-spacing: 12px;
+}
+
+.notice > image {
+  margin-right: 4px;
+  -gtk-icon-size: 20px;
+  color: var(--accent);
+}
+
+.notice.error {
+  border-color: color-mix(in srgb, var(--background) 45%, var(--alert));
+}
+
+.notice.error > image,
+.notice .reason {
+  color: var(--alert);
+}
+
+.notice .texts {
+  border-spacing: 4px;
+}
+
+.notice .text {
+  color: color-mix(in srgb, var(--background) 22%, var(--foreground));
+}
+
+toast {
+  border: 1px solid var(--outline);
+  background-color: var(--raised);
+  color: var(--foreground);
+}
+
+/* The keys. A place looks like a tile of the deck: symbols and labels have its
+ * sizes, and the grid scales them. */
+.keys {
+  padding: 6px 16px 0 20px;
+  border-spacing: 16px;
+}
+
+.page-of-keys {
+  border-spacing: 14px;
+}
+
+.pages {
+  border-spacing: 4px;
+}
+
+/* Room for the mark before the first and behind the last page. */
+.tabs {
+  margin-left: -4px;
+  padding: 0 4px;
+  border-spacing: 4px;
+}
+
+.tab {
+  min-height: 34px;
+  padding: 0 16px;
+  border-radius: 10px;
+  color: color-mix(in srgb, var(--background) 30%, var(--foreground));
+  font-weight: 500;
+  transition: background-color 140ms ease-out;
+}
+
+.tab:hover {
+  background-color: var(--raised);
+}
+
+.tab.selected {
+  background-color: color-mix(in srgb, var(--background) 82%, var(--accent));
+  color: var(--foreground);
+}
+
+.tab.drop {
+  background-color: color-mix(in srgb, var(--background) 60%, var(--accent));
+  color: var(--foreground);
+}
+
+.tab.insert-before {
+  box-shadow: -4px 0 0 -1px var(--accent);
+}
+
+.tab.insert-behind {
+  box-shadow: 4px 0 0 -1px var(--accent);
+}
+
+key:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Inside, as the strip cuts off what sticks out. */
+.tab:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.rename {
+  padding: 6px;
+  border-spacing: 8px;
+}
+
+board {
+  color: var(--accent);
+}
+
+/* A mark shows where something would be dropped, or the tab lights up. The frame
+ * of libadwaita around all of it says nothing. */
+board:drop(active),
+.tabs:drop(active) {
+  box-shadow: none;
+}
+
+key {
+  border: 1px solid var(--outline);
+  border-radius: 12px;
+  background-color: var(--raised);
+  color: var(--accent);
+  transition: background-color 140ms ease-out, border-color 140ms ease-out;
+}
+
+key:hover {
+  background-color: color-mix(in srgb, var(--background) 86%, var(--foreground));
+}
+
+key.selected {
+  border-color: var(--accent);
+  background-color: color-mix(in srgb, var(--background) 82%, var(--accent));
+}
+
+key.empty,
+key.add {
+  border-color: color-mix(in srgb, var(--background) 90%, var(--foreground));
+  background-color: transparent;
+}
+
+key.add {
+  border-style: dashed;
+  border-color: color-mix(in srgb, var(--background) 65%, var(--foreground));
+  color: color-mix(in srgb, var(--background) 35%, var(--foreground));
+}
+
+key.add:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+key.dragged {
+  opacity: 0.35;
+}
+
+key image {
+  min-height: 64px;
+  -gtk-icon-size: 64px;
+}
+
+key image.symbolic {
+  -gtk-icon-size: 48px;
+}
+
+key label {
+  color: var(--foreground);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+key label.glyph {
+  min-height: 64px;
+  color: var(--accent);
+  font-size: 52px;
+  font-weight: 600;
+}
+
+key image.warning {
+  min-height: 0;
+  -gtk-icon-size: 16px;
+  color: var(--alert);
+}
+
+.below {
+  border-spacing: 12px 4px;
+  font-size: 12px;
+  color: var(--quiet);
+}
+
+.editor {
+  padding: 2px 2px 20px;
+  border-spacing: 14px;
+}
+
+.editor .symbol image,
+.editor .symbol label {
+  min-width: 32px;
+  min-height: 32px;
+  -gtk-icon-size: 32px;
+}
+
+.editor .symbol image.symbolic {
+  -gtk-icon-size: 24px;
+  color: var(--accent);
+}
+
+.editor .symbol label.glyph {
+  color: var(--accent);
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.editor .problem {
+  padding: 0 14px;
+  border-spacing: 10px;
+  color: var(--alert);
+}
+
+.editor .buttons {
+  border-spacing: 10px;
+}
+
+.editor .delete {
+  color: var(--alert);
+}
+
+.nothing {
+  margin-top: 60px;
+}
+
+/* Choosing what a key does and how it looks. The window behind it is black, so
+ * the dialog has to be a little lighter. */
+floating-sheet > sheet {
+  background-color: color-mix(in srgb, var(--background) 95%, var(--foreground));
+  border: 1px solid var(--outline);
+}
+
+.reason {
+  color: var(--alert);
+}
+
+.kinds {
+  min-width: 168px;
+}
+
+.choose .page {
+  padding: 18px 20px;
+  border-spacing: 12px;
+}
+
+.choose .offers {
+  padding: 4px 16px 16px;
+}
+
+.programs {
+  padding: 4px 16px 0;
+  border-spacing: 12px;
+}
+
+.characters {
+  border-top: 1px solid var(--outline);
+}
+
+floating-sheet toolbarview > .bottom-bar {
+  background: none;
+}
+
+entry.large {
+  min-height: 44px;
+  font-size: 16px;
+}
+
+.field {
+  border-spacing: 10px;
+}
+
+.choices {
+  background: none;
+}
+
+.choices > row {
+  margin: 1px 0;
+  border-radius: 10px;
+}
+
+.choice {
+  padding: 6px 8px;
+  border-spacing: 14px;
+}
+
+.choice image {
+  min-width: 36px;
+  min-height: 36px;
+  -gtk-icon-size: 36px;
+}
+
+.choice image.symbolic {
+  -gtk-icon-size: 24px;
+  color: var(--accent);
+}
+
+.choice .name {
+  font-weight: 500;
+}
+
+.choice .description {
+  font-size: 13px;
+  color: var(--quiet);
+}
+
+.numbers {
+  border-spacing: 10px;
+}
+
+.numbers button {
+  min-height: 56px;
+  font-size: 20px;
+}
+
+.numbers button.current {
+  background-color: color-mix(in srgb, var(--background) 74%, var(--accent));
+}
+
+.icons {
+  background: none;
+}
+
+.icons > child {
+  padding: 0;
+  border-radius: 10px;
+}
+
+.icon image {
+  min-width: 48px;
+  min-height: 56px;
+  -gtk-icon-size: 40px;
+}
+
+.icon image.symbolic {
+  -gtk-icon-size: 28px;
+}
+
+.characters {
+  padding: 10px 16px;
+  border-spacing: 10px;
+}
+
+/* The devices of Home Assistant: on the left those on the deck, on the right
+ * everything else. */
+.home-devices {
+  padding: 6px 20px 16px;
+  border-spacing: 24px;
+}
+
+.column {
+  border-spacing: 12px;
+}
+
+.column .head {
+  min-height: 34px;
+  border-spacing: 10px;
+}
+
+.column .count,
+.column .hint {
+  font-size: 13px;
+  color: var(--quiet);
+}
+
+.column .hint {
+  font-size: 12px;
+}
+
+.filters {
+  border-spacing: 10px;
+}
+
+/* All four fit into the smallest window. */
+.filters toggle {
+  padding: 0 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.loading {
+  border-spacing: 14px;
+}
+
+.device {
+  min-height: 52px;
+  border-spacing: 12px;
+}
+
+.device .kind {
+  -gtk-icon-size: 22px;
+  color: color-mix(in srgb, var(--background) 25%, var(--accent));
+}
+
+.device .detail {
+  font-size: 12px;
+  /* Tells devices of the same name apart, also in a selected row. */
+  color: color-mix(in srgb, var(--background) 28%, var(--foreground));
+}
+
+.device .detail.missing {
+  color: var(--alert);
+}
+
+.available {
+  background: none;
+}
+
+.available > row {
+  padding: 0 12px;
+  border-radius: 10px;
+}
+
+/* What Enter would choose. Quiet while nobody is searching. */
+.available > row:selected {
+  background-color: color-mix(in srgb, var(--background) 92%, var(--accent));
+}
+
+.column:focus-within .available > row:selected {
+  background-color: color-mix(in srgb, var(--background) 80%, var(--accent));
+}
+
+.available .state {
+  color: color-mix(in srgb, var(--background) 55%, var(--foreground));
+}
+
+.available .chosen .state {
+  color: var(--accent);
+}
+
+.on-deck {
+  padding: 4px 0;
+  background: none;
+}
+
+.on-deck button {
+  color: color-mix(in srgb, var(--background) 45%, var(--foreground));
+}
+
+.on-deck button:hover,
+.on-deck button:focus-visible {
+  color: var(--foreground);
+}
+
+.on-deck > row {
+  padding: 0 6px 0 0;
+  border-radius: 0;
+  transition: background-color 300ms ease-out;
+}
+
+.on-deck > row.found {
+  background-color: color-mix(in srgb, var(--background) 74%, var(--accent));
+}
+
+.on-deck > row.dragged {
+  opacity: 0.35;
+}
+
+.on-deck > row.insert-before {
+  box-shadow: inset 0 3px 0 0 var(--accent);
+}
+
+.on-deck > row.insert-behind {
+  box-shadow: inset 0 -3px 0 0 var(--accent);
+}
+
+.dragged-device {
+  padding: 8px 14px 8px 10px;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  border-spacing: 10px;
+  background-color: var(--raised);
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+.dragged-device .kind {
+  -gtk-icon-size: 20px;
+  color: var(--accent);
+}
+
+.on-deck .handle {
+  color: color-mix(in srgb, var(--background) 60%, var(--foreground));
+}
+
+/* Looks like text until somebody wants to change it. */
+.on-deck entry.name {
+  min-height: 24px;
+  margin-left: -7px;
+  padding: 0 6px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  outline: none;
+  background: none;
+  font-weight: 600;
+}
+
+/* The name from Home Assistant counts as well. */
+.on-deck entry.name > text > placeholder {
+  color: color-mix(in srgb, var(--background) 12%, var(--foreground));
+  opacity: 1;
+  font-weight: 400;
+}
+
+.on-deck > row:hover entry.name {
+  border-color: var(--outline);
+}
+
+.on-deck > row entry.name:focus-within {
+  border-color: var(--accent);
+  background-color: var(--background);
+}
+
+.on-deck > row entry.name.error {
+  border-color: var(--alert);
+}
+
+/* Holds two rows together that are one on the deck. */
+.bracket {
+  min-width: 7px;
+  margin: 0 -7px 0 5px;
+  border: 0 solid color-mix(in srgb, var(--background) 45%, var(--accent));
+}
+
+.bracket.first {
+  min-width: 5px;
+  margin-top: 14px;
+  border-width: 2px 0 0 2px;
+  border-top-left-radius: 6px;
+}
+
+.bracket.second {
+  min-width: 5px;
+  margin-bottom: 14px;
+  border-width: 0 0 2px 2px;
+  border-bottom-left-radius: 6px;
+}
+
+.swipe {
+  padding: 7px 14px;
+  border-spacing: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.swipe separator {
+  background-color: color-mix(in srgb, var(--background) 60%, var(--accent));
+}
+
+/* How the deck stands with the services, and signing in to them. */
+.connections {
+  padding: 12px 24px 24px;
+  border-spacing: 14px;
+}
+
+.service {
+  padding: 18px 20px;
+  border-spacing: 18px;
+}
+
+.service .symbol {
+  -gtk-icon-size: 32px;
+  color: var(--accent);
+}
+
+.service .texts {
+  border-spacing: 5px;
+}
+
+.service .name {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.service .line {
+  border-spacing: 8px;
+  color: var(--quiet);
+}
+
+.service .mark {
+  min-width: 16px;
+  min-height: 16px;
+}
+
+.service .detail {
+  font-size: 14px;
+  color: var(--quiet);
+}
+
+/* Rarely needed as long as everything works. */
+.service button.flat {
+  font-weight: 500;
+  color: var(--quiet);
+}
+
+.service button.flat:hover,
+.service button.flat:focus-visible {
+  color: var(--foreground);
+}
+
+.service.good .line {
+  color: var(--foreground);
+}
+
+.service.good .mark,
+.service.busy .mark {
+  color: var(--accent);
+}
+
+.service.warning .line,
+.service.login .line {
+  color: var(--alert);
+}
+
+.foot {
+  margin-top: 6px;
+  border-spacing: 10px;
+  font-size: 14px;
+}
+
+.foot button {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.version {
+  padding-left: 4px;
+  color: var(--quiet);
+}
+
+.login-page {
+  padding: 8px 28px 20px;
+  border-spacing: 14px;
+}
+
+.login-page .hint {
+  font-size: 13px;
+  color: var(--quiet);
+}
+
+.login-page.form {
+  border-spacing: 26px;
+}
+
+.question {
+  border-spacing: 8px;
+}
+
+.block {
+  border-spacing: 14px;
+}
+
+.block .texts {
+  border-spacing: 8px;
+}
+
+.block .number {
+  min-width: 26px;
+  min-height: 26px;
+  margin-top: -2px;
+  border-radius: 13px;
+  background-color: color-mix(in srgb, var(--background) 74%, var(--accent));
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.block .point {
+  min-width: 14px;
+  color: var(--accent);
+}
+
+.copy {
+  font-family: monospace;
+}
+
+.login-page.message {
+  border-spacing: 16px;
+}
+
+.login-page.message .body {
+  border-spacing: 12px;
+  color: color-mix(in srgb, var(--background) 22%, var(--foreground));
+}
+
+.login-page.message .mark {
+  -gtk-icon-size: 40px;
+  color: var(--accent);
+}
+
+.login-page.message.failure .mark {
+  color: var(--alert);
+}
+
+.steps {
+  padding: 12px 16px;
+  border-spacing: 12px;
+}
+
+.steps button {
+  min-width: 96px;
+}
+
+.log {
+  font-family: monospace;
+  padding: 8px 16px 16px;
+  background: none;
+  font-size: 13px;
+}

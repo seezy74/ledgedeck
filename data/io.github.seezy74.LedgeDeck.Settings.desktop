@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=LedgeDeck Settings
+Name[de]=LedgeDeck-Einstellungen
+GenericName=Touch Deck Setup
+GenericName[de]=Touch-Deck einrichten
+Comment=Set up the keys, pages, Home Assistant and logins of the deck
+Comment[de]=Tasten, Seiten, Home Assistant und Anmeldungen des Decks einrichten
+Keywords=Deck;Keys;Xeneon;Touch;Discord;Home Assistant;
+Keywords[de]=Deck;Tasten;Xeneon;Touch;Discord;Home Assistant;
+Icon=io.github.seezy74.LedgeDeck.Settings
+Exec=ledgedeck settings
+Categories=Settings;
+StartupNotify=true
+StartupWMClass=io.github.seezy74.LedgeDeck.Settings

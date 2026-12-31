@@ -1,0 +1,55 @@
+# LedgeDeck configuration. Changes take effect right away.
+#
+# Every key has a label (its name), an icon and exactly one action.
+
+[[page]]
+name = "Apps"
+
+[[page.key]]
+label = "Browser"
+icon = "web-browser"
+action = { type = "launch", command = ["example-browser"] }
+
+# Only useful on the large monitor
+[[page.key]]
+label = "Files"
+icon = "folder"
+action = { type = "launch", command = ["example-files"] }
+# hold = true
+
+[[page]]
+name = "System"
+
+[[page.key]]
+label = "Menü"
+icon = "open-menu-symbolic"
+action = { type = "run", command = ["example-shell", "menu", "open"] }
+hold = true   # not by accident
+
+[discord]
+client_id = "123456789012345678"
+
+# Home Assistant: the token belongs in the keyring, not in this file.
+[home]
+url = "http://192.0.2.10:8123"
+# The most important one first
+climate = ["climate.example_heating"]
+lights = [
+  "light.example_ceiling",
+  "light.example_shelf", # behind the books
+  # Second room
+  "light.example_counter",
+]
+# Only three, or it gets crowded
+sensors = [
+  "sensor.example_temperature",
+  "sensor.example_humidity",
+  "sensor.example_power",
+]
+
+# Own names
+[home.names]
+"light.example_ceiling" = "Ceiling"
+"sensor.example_humidity" = "Humidity"   # in percent
+"sensor.example_power" = "Café"
+"light.example_unlisted" = "Not chosen"

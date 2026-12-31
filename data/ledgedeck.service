@@ -1,0 +1,26 @@
+[Unit]
+Description=LedgeDeck, the touch deck on the Xeneon Edge
+PartOf=graphical-session.target
+After=graphical-session.target
+# Never gives up: the deck has to come back however often it has failed.
+StartLimitIntervalSec=0
+
+[Service]
+Type=exec
+ExecStart=%h/.local/bin/ledgedeck
+Restart=on-failure
+# How GTK ends when the compositor is gone. That happens at every logout, so it
+# is no failure, but if the session goes on, the deck has to come back.
+SuccessExitStatus=1
+RestartForceExitStatus=1
+# After 1 s, then ever later up to 30 s.
+RestartSec=1
+RestartSteps=5
+RestartMaxDelaySec=30
+# Commands that the deck has started go on without it.
+KillMode=process
+# A core dump would contain the tokens for Discord and Home Assistant.
+LimitCORE=0:infinity
+
+[Install]
+WantedBy=graphical-session.target

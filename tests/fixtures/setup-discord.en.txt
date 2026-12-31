@@ -1,0 +1,171 @@
+Connect LedgeDeck to Discord
+
+Discord can only be controlled through a small “app” of your own. You create it
+once, which takes about two minutes. If you already have one, go straight to step 7.
+
+  1. Open https://discord.com/developers/applications in your browser and log in.
+  2. Click “New Application”, enter a name such as LedgeDeck and confirm with
+     “Create”.
+  3. Click “OAuth2” on the left.
+  4. Under “Redirects”, click “Add Redirect” and enter exactly this:
+     http://127.0.0.1
+  5. Turn on “Public Client”.
+  6. Click “Save Changes” at the bottom. Signing in does not work without saving.
+  7. Click “General Information” on the left and copy the “Application ID”.
+
+You do not need the “Client Secret”. Do not enter it anywhere.
+
+Application ID: The Application ID consists of digits only.
+Application ID: Error: Canceled, nothing was changed.
+=====
+Connect LedgeDeck to Discord
+
+Discord can only be controlled through a small “app” of your own. You create it
+once, which takes about two minutes. If you already have one, go straight to step 7.
+
+  1. Open https://discord.com/developers/applications in your browser and log in.
+  2. Click “New Application”, enter a name such as LedgeDeck and confirm with
+     “Create”.
+  3. Click “OAuth2” on the left.
+  4. Under “Redirects”, click “Add Redirect” and enter exactly this:
+     http://127.0.0.1
+  5. Turn on “Public Client”.
+  6. Click “Save Changes” at the bottom. Signing in does not work without saving.
+  7. Click “General Information” on the left and copy the “Application ID”.
+
+You do not need the “Client Secret”. Do not enter it anywhere.
+
+Application ID: 
+Connecting to Discord. This can take half a minute, because Discord limits new
+connections. Please wait.
+Error: Discord is not running. Start Discord, log in there and try again.
+=====
+Connect LedgeDeck to Discord
+
+Discord can only be controlled through a small “app” of your own. You create it
+once, which takes about two minutes. If you already have one, go straight to step 7.
+
+  1. Open https://discord.com/developers/applications in your browser and log in.
+  2. Click “New Application”, enter a name such as LedgeDeck and confirm with
+     “Create”.
+  3. Click “OAuth2” on the left.
+  4. Under “Redirects”, click “Add Redirect” and enter exactly this:
+     http://127.0.0.1
+  5. Turn on “Public Client”.
+  6. Click “Save Changes” at the bottom. Signing in does not work without saving.
+  7. Click “General Information” on the left and copy the “Application ID”.
+
+You do not need the “Client Secret”. Do not enter it anywhere.
+
+Application ID: 
+Connecting to Discord. This can take half a minute, because Discord limits new
+connections. Please wait.
+
+Now switch to Discord. A window there asks whether your app may have access.
+Click “Authorize”. You have two minutes to do so.
+Error: The redirect is missing from your Discord app. This is how to fix it:
+  1. Open https://discord.com/developers/applications and click your app.
+  2. Click “OAuth2” on the left.
+  3. Under “Redirects” it has to say exactly http://127.0.0.1, without a slash at the end.
+  4. Click “Save Changes” at the bottom.
+Then start `ledgedeck setup discord` again.
+=====
+Connect LedgeDeck to Discord
+
+Discord can only be controlled through a small “app” of your own. You create it
+once, which takes about two minutes. If you already have one, go straight to step 7.
+
+  1. Open https://discord.com/developers/applications in your browser and log in.
+  2. Click “New Application”, enter a name such as LedgeDeck and confirm with
+     “Create”.
+  3. Click “OAuth2” on the left.
+  4. Under “Redirects”, click “Add Redirect” and enter exactly this:
+     http://127.0.0.1
+  5. Turn on “Public Client”.
+  6. Click “Save Changes” at the bottom. Signing in does not work without saving.
+  7. Click “General Information” on the left and copy the “Application ID”.
+
+You do not need the “Client Secret”. Do not enter it anywhere.
+
+Application ID: 
+Connecting to Discord. This can take half a minute, because Discord limits new
+connections. Please wait.
+
+Now switch to Discord. A window there asks whether your app may have access.
+Click “Authorize”. You have two minutes to do so.
+Error: Discord refused a request (code 5000). Did you click “Cancel” in the window? If so, just start `ledgedeck setup discord` again.
+=====
+Connect LedgeDeck to Discord
+
+Discord can only be controlled through a small “app” of your own. You create it
+once, which takes about two minutes. If you already have one, go straight to step 7.
+
+  1. Open https://discord.com/developers/applications in your browser and log in.
+  2. Click “New Application”, enter a name such as LedgeDeck and confirm with
+     “Create”.
+  3. Click “OAuth2” on the left.
+  4. Under “Redirects”, click “Add Redirect” and enter exactly this:
+     http://127.0.0.1
+  5. Turn on “Public Client”.
+  6. Click “Save Changes” at the bottom. Signing in does not work without saving.
+  7. Click “General Information” on the left and copy the “Application ID”.
+
+You do not need the “Client Secret”. Do not enter it anywhere.
+
+Application ID: 
+Connecting to Discord. This can take half a minute, because Discord limits new
+connections. Please wait.
+Error: Discord does not respond. There are two common reasons:
+  - Discord limits new connections. Wait a minute and try again.
+  - A window that asks for access is still open there, sometimes behind other
+    windows. Close it and try again.
+If neither helps, quit Discord completely (right-click its icon in the system tray,
+“Quit Discord”) and start it again.
+=====
+Connect LedgeDeck to Discord
+
+Discord can only be controlled through a small “app” of your own. You create it
+once, which takes about two minutes. If you already have one, go straight to step 7.
+
+  1. Open https://discord.com/developers/applications in your browser and log in.
+  2. Click “New Application”, enter a name such as LedgeDeck and confirm with
+     “Create”.
+  3. Click “OAuth2” on the left.
+  4. Under “Redirects”, click “Add Redirect” and enter exactly this:
+     http://127.0.0.1
+  5. Turn on “Public Client”.
+  6. Click “Save Changes” at the bottom. Signing in does not work without saving.
+  7. Click “General Information” on the left and copy the “Application ID”.
+
+You do not need the “Client Secret”. Do not enter it anywhere.
+
+Application ID: 
+Connecting to Discord. This can take half a minute, because Discord limits new
+connections. Please wait.
+
+Now switch to Discord. A window there asks whether your app may have access.
+Click “Authorize”. You have two minutes to do so.
+Access granted. Finishing the login…
+
+Done. Current state in Discord – microphone: muted, sound: on.
+-> 123456789012345678
+=====
+Connect LedgeDeck to Discord
+
+Discord can only be controlled through a small “app” of your own. You create it
+once, which takes about two minutes. If you already have one, go straight to step 7.
+
+  1. Open https://discord.com/developers/applications in your browser and log in.
+  2. Click “New Application”, enter a name such as LedgeDeck and confirm with
+     “Create”.
+  3. Click “OAuth2” on the left.
+  4. Under “Redirects”, click “Add Redirect” and enter exactly this:
+     http://127.0.0.1
+  5. Turn on “Public Client”.
+  6. Click “Save Changes” at the bottom. Signing in does not work without saving.
+  7. Click “General Information” on the left and copy the “Application ID”.
+
+You do not need the “Client Secret”. Do not enter it anywhere.
+
+Application ID (press Enter for 123456789012345678): Error: Canceled, nothing was changed.
+=====

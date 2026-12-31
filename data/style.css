@@ -1,0 +1,599 @@
+/* The colours --background, --foreground, --accent and --alert are set by
+ * src/ui/theme.rs. Sizes are logical pixels. */
+
+/* Nothing from the GTK theme or the user's gtk.css shines through. */
+.ledgedeck,
+.ledgedeck * {
+  all: unset;
+}
+
+.ledgedeck {
+  --raised: color-mix(in srgb, var(--background) 91%, var(--foreground));
+  --outline: color-mix(in srgb, var(--background) 83%, var(--foreground));
+  --quiet: color-mix(in srgb, var(--background) 65%, var(--foreground));
+
+  color: var(--foreground);
+  font-family: "Adwaita Sans", "Noto Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.ledgedeck.deck {
+  background-color: var(--background);
+}
+
+.zones {
+  margin: 16px 16px 0;
+}
+
+/* The page dots of the middle zone use the lower margin as well. */
+.side {
+  margin-bottom: 16px;
+}
+
+/* The tile's own colour tints symbolic icons and the ring of a held key. */
+.tile {
+  padding: 11px 9px;
+  border: 1px solid var(--outline);
+  border-radius: 20px;
+  border-spacing: 12px;
+  background-color: var(--raised);
+  color: var(--accent);
+  transition: transform 140ms ease-out, background-color 140ms ease-out,
+    border-color 140ms ease-out;
+}
+
+.tile.pressed {
+  border-color: var(--accent);
+  background-color: color-mix(in srgb, var(--background) 74%, var(--accent));
+  transform: scale(0.96);
+  transition-duration: 40ms;
+}
+
+/* Same box for all symbols, so that the labels line up. */
+.tile image {
+  min-height: 64px;
+  -gtk-icon-size: 64px;
+}
+
+.tile image.symbolic {
+  -gtk-icon-size: 48px;
+}
+
+.tile label {
+  color: var(--foreground);
+}
+
+/* An icon of one or two characters, in the box of the other symbols. */
+.tile label.glyph {
+  min-height: 64px;
+  color: var(--accent);
+  font-size: 52px;
+  font-weight: 600;
+}
+
+.tile.failed,
+.tile.failed label {
+  color: var(--alert);
+}
+
+.tile.failed {
+  border-color: var(--alert);
+}
+
+.footer {
+  border-spacing: 16px;
+}
+
+.dots {
+  border-spacing: 8px;
+}
+
+.dot {
+  min-width: 8px;
+  min-height: 8px;
+  border-radius: 4px;
+  background-color: var(--quiet);
+  transition: min-width 160ms ease-out, background-color 160ms ease-out;
+}
+
+.dot.current {
+  min-width: 24px;
+  background-color: var(--accent);
+}
+
+.notice {
+  border-spacing: 8px;
+  color: var(--alert);
+}
+
+.notice image {
+  -gtk-icon-size: 16px;
+}
+
+.tab {
+  min-width: 158px;
+  min-height: 35px;
+  border: 1px solid var(--outline);
+  border-bottom-width: 0;
+  border-radius: 18px 18px 0 0;
+  background-color: var(--raised);
+  color: var(--accent);
+  transition: background-color 140ms ease-out;
+}
+
+.tab.pressed {
+  background-color: color-mix(in srgb, var(--background) 74%, var(--accent));
+}
+
+.tab image {
+  -gtk-icon-size: 20px;
+}
+
+/* No transition of the colours: a microphone that has opened must not look
+ * muted for a moment longer. */
+.voice-tile {
+  padding: 15px 11px 17px;
+  border: 1px solid var(--outline);
+  border-radius: 24px;
+  background-color: var(--raised);
+  transition: transform 140ms ease-out;
+}
+
+.voice-tile image {
+  color: var(--accent);
+}
+
+.voice-tile .heading {
+  font-size: 17px;
+  color: color-mix(in srgb, var(--background) 25%, var(--foreground));
+}
+
+.voice-tile .line {
+  min-height: 40px;
+  border-spacing: 10px;
+}
+
+.voice-tile .state {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.voice-tile.on .state,
+.voice-tile.off .state {
+  font-size: 32px;
+}
+
+/* Only these two accept taps, so only they look pressed. */
+.voice-tile.on.pressed,
+.voice-tile.off.pressed {
+  border-color: var(--accent);
+  background-color: color-mix(in srgb, var(--background) 74%, var(--accent));
+  transform: scale(0.96);
+  transition-duration: 40ms;
+}
+
+/* Filled red means: Discord confirms that it is off. Nothing else looks alike. */
+.voice-tile.off {
+  border-color: var(--alert);
+  background-color: var(--alert);
+  color: var(--background);
+}
+
+.voice-tile.off image,
+.voice-tile.off .heading {
+  color: var(--background);
+}
+
+.voice-tile.off.pressed {
+  border-color: var(--alert);
+  background-color: color-mix(in srgb, var(--background) 25%, var(--alert));
+}
+
+.voice-tile.waiting {
+  border-color: var(--accent);
+}
+
+.voice-tile.waiting image {
+  color: var(--quiet);
+}
+
+.voice-tile.waiting image.spinner {
+  color: var(--accent);
+  animation: spin 900ms linear infinite;
+}
+
+@keyframes spin {
+  to {
+    -gtk-icon-transform: rotate(1turn);
+  }
+}
+
+/* Not red, although it is an error: that would say "muted" from afar. */
+.voice-tile.unconfirmed {
+  border: 3px solid var(--foreground);
+  padding: 13px 9px 15px;
+}
+
+.voice-tile.unconfirmed image {
+  color: var(--foreground);
+}
+
+.voice-tile.grey {
+  background-color: color-mix(in srgb, var(--background) 96%, var(--foreground));
+}
+
+.voice-tile.grey image {
+  color: color-mix(in srgb, var(--background) 55%, var(--foreground));
+}
+
+.voice-tile.grey .heading,
+.voice-tile.grey .state,
+.voice-tile.grey .hint {
+  color: color-mix(in srgb, var(--background) 35%, var(--foreground));
+}
+
+.voice-tile.grey .state {
+  font-size: 20px;
+}
+
+.voice-tile .advice {
+  font-size: 14px;
+}
+
+.voice-tile .command {
+  font-size: 12px;
+}
+
+.media {
+  padding: 13px;
+  border: 1px solid var(--outline);
+  border-radius: 20px;
+  border-spacing: 16px;
+  background-color: var(--raised);
+}
+
+.media .header {
+  border-spacing: 16px;
+}
+
+.media .cover {
+  border-radius: 12px;
+  background-color: var(--outline);
+  color: var(--quiet);
+}
+
+.media .texts {
+  border-spacing: 4px;
+}
+
+.media .title {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.media .artist {
+  font-size: 14px;
+  color: color-mix(in srgb, var(--background) 32%, var(--foreground));
+}
+
+.media .status {
+  border-spacing: 6px;
+  font-size: 13px;
+  color: var(--accent);
+}
+
+.media .buttons {
+  border-spacing: 12px;
+}
+
+.media-button {
+  border-radius: 16px;
+  background-color: var(--outline);
+  color: var(--accent);
+  transition: transform 140ms ease-out, background-color 140ms ease-out,
+    color 140ms ease-out;
+}
+
+.media-button.pressed {
+  background-color: color-mix(in srgb, var(--background) 74%, var(--accent));
+  transform: scale(0.96);
+  transition-duration: 40ms;
+}
+
+.media-button.disabled {
+  background-color: color-mix(in srgb, var(--background) 93%, var(--foreground));
+  color: var(--quiet);
+  transform: none;
+}
+
+.media .volume {
+  border-spacing: 12px;
+}
+
+.volume-button {
+  border-radius: 16px;
+  background-color: var(--outline);
+  color: var(--accent);
+  transition: transform 140ms ease-out, background-color 140ms ease-out,
+    color 140ms ease-out;
+}
+
+.volume-button.pressed {
+  background-color: color-mix(in srgb, var(--background) 74%, var(--accent));
+  transform: scale(0.96);
+  transition-duration: 40ms;
+}
+
+/* The track is 10 px high; the touch target around it takes the whole row. */
+.volume-track trough {
+  min-height: 10px;
+  border-radius: 5px;
+  background-color: color-mix(in srgb, var(--background) 74%, var(--foreground));
+}
+
+.volume-track highlight {
+  min-height: 10px;
+  border-radius: 5px;
+  background-color: var(--accent);
+}
+
+.volume-track slider {
+  min-width: 24px;
+  min-height: 24px;
+  margin: -7px;
+  border-radius: 12px;
+  background-color: var(--foreground);
+  transition: transform 140ms ease-out;
+}
+
+.volume-track.pressed slider {
+  transform: scale(1.2);
+}
+
+.volume-track.muted {
+  opacity: 0.4;
+}
+
+.volume-text {
+  font-feature-settings: "tnum";
+}
+
+.volume.disabled .volume-button {
+  background-color: color-mix(in srgb, var(--background) 93%, var(--foreground));
+  color: var(--quiet);
+  transform: none;
+}
+
+.volume.disabled .volume-track {
+  opacity: 0.4;
+}
+
+.volume.disabled slider {
+  opacity: 0;
+}
+
+.volume.disabled .volume-text {
+  color: color-mix(in srgb, var(--background) 45%, var(--foreground));
+}
+
+.reason {
+  min-height: 24px;
+  border-spacing: 10px;
+  padding: 0 4px;
+  font-size: 15px;
+  color: color-mix(in srgb, var(--background) 20%, var(--foreground));
+}
+
+.reason .command {
+  font-size: 13px;
+}
+
+/* Fades into the background where the list goes on. */
+.scroll-area undershoot.top {
+  background: linear-gradient(to bottom, var(--background), transparent);
+}
+
+.scroll-area undershoot.bottom {
+  background: linear-gradient(to top, var(--background), transparent);
+}
+
+.home-tile {
+  border: 1px solid var(--outline);
+  border-radius: 20px;
+  background-color: var(--raised);
+}
+
+.home-tile.grey {
+  background-color: color-mix(in srgb, var(--background) 96%, var(--foreground));
+}
+
+.home-tile .name {
+  font-size: 17px;
+}
+
+.climate .heading image.mark {
+  color: var(--quiet);
+}
+
+.climate .heading image.mark.active {
+  color: var(--accent);
+}
+
+.home-tile image.spinner,
+.climate .heading image.mark.spinner,
+.reason image.spinner {
+  color: var(--accent);
+  animation: spin 900ms linear infinite;
+}
+
+.light {
+  transition: transform 140ms ease-out, border-color 140ms ease-out;
+}
+
+.light .row {
+  padding: 0 18px;
+  border-spacing: 14px;
+}
+
+.light image {
+  color: var(--quiet);
+}
+
+/* The same tone as the text next to it. */
+.home-tile.grey image.mark,
+.climate.grey .heading image.mark,
+.light.grey image {
+  color: color-mix(in srgb, var(--background) 36%, var(--foreground));
+}
+
+.light.on image {
+  color: var(--accent);
+}
+
+.light .state {
+  font-size: 20px;
+  font-weight: 700;
+  font-feature-settings: "tnum";
+}
+
+/* Quiet enough for the text on it. */
+.light .fill {
+  color: color-mix(in srgb, var(--background) 66%, var(--accent));
+}
+
+.light.pressed:not(.grey) {
+  border-color: var(--accent);
+  transform: scale(0.98);
+  transition-duration: 40ms;
+}
+
+.light.dimming {
+  border-color: var(--accent);
+}
+
+.light.dimming .fill {
+  color: color-mix(in srgb, var(--background) 52%, var(--accent));
+}
+
+.climate {
+  padding: 9px 12px 9px;
+  border-spacing: 10px;
+}
+
+.climate .heading {
+  min-height: 26px;
+  padding: 0 4px;
+  border-spacing: 8px;
+}
+
+.climate .status {
+  font-size: 15px;
+  color: color-mix(in srgb, var(--background) 25%, var(--foreground));
+}
+
+.climate .controls {
+  border-spacing: 10px;
+}
+
+.climate .current {
+  padding: 0 4px;
+  font-size: 20px;
+  font-feature-settings: "tnum";
+}
+
+.climate .target {
+  font-size: 22px;
+  font-weight: 700;
+  font-feature-settings: "tnum";
+}
+
+/* The user's wish, not yet the device's target. */
+.climate.pending .target,
+.climate.pending .status {
+  color: var(--accent);
+}
+
+.home-button {
+  border-radius: 16px;
+  background-color: var(--outline);
+  color: var(--accent);
+  transition: transform 140ms ease-out, background-color 140ms ease-out,
+    color 140ms ease-out;
+}
+
+/* Filled means on, as with the lights. */
+.home-button.power {
+  color: color-mix(in srgb, var(--background) 40%, var(--foreground));
+}
+
+.home-button.power.on {
+  background-color: color-mix(in srgb, var(--background) 52%, var(--accent));
+  color: var(--foreground);
+}
+
+.home-button.pressed {
+  background-color: color-mix(in srgb, var(--background) 74%, var(--accent));
+  color: var(--accent);
+  transform: scale(0.96);
+  transition-duration: 40ms;
+}
+
+.home-button.disabled {
+  background-color: color-mix(in srgb, var(--background) 93%, var(--foreground));
+  color: var(--quiet);
+  transform: none;
+}
+
+.sensor {
+  padding: 7px 14px;
+  border-spacing: 2px;
+}
+
+.home-tile.sensor .name {
+  font-size: 14px;
+  color: color-mix(in srgb, var(--background) 25%, var(--foreground));
+}
+
+.sensor .reading {
+  border-spacing: 8px;
+}
+
+.sensor .value {
+  font-size: 21px;
+  font-weight: 700;
+  font-feature-settings: "tnum";
+}
+
+.home-tile.grey label {
+  color: color-mix(in srgb, var(--background) 36%, var(--foreground));
+}
+
+/* A sentence, not a value. */
+.light.grey .state,
+.sensor.grey .value {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.home-hint {
+  border-spacing: 14px;
+}
+
+.home-hint image {
+  color: var(--quiet);
+}
+
+.home-hint .text {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.home-hint .advice {
+  font-size: 17px;
+}
+
+.home-hint .command {
+  font-size: 14px;
+  color: color-mix(in srgb, var(--background) 25%, var(--foreground));
+}

@@ -1,0 +1,99 @@
+# LedgeDeck – Konfiguration. Änderungen gelten sofort. Bequemer geht es im Fenster
+# „LedgeDeck-Einstellungen“, es schreibt in dieselbe Datei.
+#
+# Jede Taste hat label (Name), icon und genau eine action. icon ist der Name eines
+# Symbols oder der ganze Pfad einer Bilddatei (PNG oder SVG, beginnt mit "/"); ein
+# oder zwei Zeichen (etwa "1") werden stattdessen groß angezeigt.
+#   { type = "launch", command = ["programm", "argument"] }   Programm starten
+#   { type = "launch", command = ["programm.desktop"] }       dasselbe über seinen Starter-Eintrag
+#   { type = "run", command = ["programm", "argument"] }      Befehl ausführen
+#   { type = "workspace", name = "1" }                        Workspace wechseln
+#   { type = "hide-deck" }                                    Deck ausblenden
+#   { type = "settings" }                                     Einstellungen öffnen
+# Mit hold = true muss die Taste gehalten statt getippt werden.
+# Eine Seite fasst höchstens 18 Tasten.
+#
+# Schreibe keine Passwörter oder Tokens in eine Taste: Schlägt ein Befehl fehl,
+# landet seine Fehlerausgabe im Protokoll, und darin kann alles stehen.
+
+[[page]]
+name = "Apps"
+
+[[page.key]]
+label = "Firefox"
+icon = "firefox"
+action = { type = "launch", command = ["firefox"] }
+
+[[page.key]]
+label = "Discord"
+icon = "discord"
+action = { type = "launch", command = ["discord"] }
+
+[[page.key]]
+label = "Steam"
+icon = "steam"
+action = { type = "launch", command = ["steam"] }
+
+[[page.key]]
+label = "OBS"
+icon = "com.obsproject.Studio"
+action = { type = "launch", command = ["obs"] }
+
+[[page.key]]
+label = "Kitty"
+icon = "kitty"
+action = { type = "launch", command = ["kitty"] }
+
+[[page.key]]
+label = "Dolphin"
+icon = "org.kde.dolphin"
+action = { type = "launch", command = ["dolphin"] }
+
+[[page]]
+name = "System"
+
+[[page.key]]
+label = "Workspace 1"
+icon = "1"
+action = { type = "workspace", name = "1" }
+
+[[page.key]]
+label = "Workspace 2"
+icon = "2"
+action = { type = "workspace", name = "2" }
+
+[[page.key]]
+label = "Workspace 3"
+icon = "3"
+action = { type = "workspace", name = "3" }
+
+[[page.key]]
+label = "Deck ausblenden"
+icon = "view-conceal-symbolic"
+action = { type = "hide-deck" }
+
+[[page.key]]
+label = "Einstellungen"
+icon = "applications-system-symbolic"
+action = { type = "settings" }
+
+# Discord: ID deiner eigenen Discord-App (nur die ID, niemals ein Geheimnis).
+# [discord]
+# client_id = "123456789012345678"
+
+# Home Assistant: Das Token gehört in den Schlüsselbund, nicht in diese Datei. Die
+# Einstellungen oder `ledgedeck setup home-assistant` richten beides ein, die IDs zeigt
+# `ledgedeck ha list`.
+# [home]
+# url = "http://192.168.1.20:8123"
+#
+# Thermostate, Lichter und Sensoren in der Reihenfolge, in der das Deck sie zeigt.
+# entities = [
+#   "climate.wohnzimmer",
+#   "light.wohnzimmer",
+#   "sensor.luftfeuchte",
+# ]
+#
+# Eigene Namen auf dem Deck statt der Namen aus Home Assistant (höchstens 40 Zeichen).
+# [home.names]
+# "sensor.luftfeuchte" = "Bad"

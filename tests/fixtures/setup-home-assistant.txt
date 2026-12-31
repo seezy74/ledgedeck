@@ -1,0 +1,122 @@
+LedgeDeck mit Home Assistant verbinden
+
+Das Deck braucht ein „langlebiges Zugriffstoken“. Das ist eine Art Passwort, das nur
+für das Deck gilt und das du in Home Assistant jederzeit wieder löschen kannst.
+
+Am besten legst du dafür zuerst unter „Einstellungen“, „Personen“ einen eigenen
+Benutzer ohne Administratorrechte an und meldest dich mit ihm im Browser an.
+
+  1. Öffne Home Assistant im Browser.
+  2. Klicke unten links auf dein Profilbild.
+  3. Klicke oben auf „Sicherheit“.
+  4. Klicke ganz unten bei „Langlebige Zugriffstoken“ auf „Token erstellen“ und gib
+     als Namen zum Beispiel LedgeDeck ein.
+  5. Kopiere das Token gleich, es wird nur dieses eine Mal angezeigt.
+
+Mit http:// gehen alle Daten, auch das Token, unverschlüsselt durch dein Heimnetz.
+
+Adresse, wie im Browser bis zum ersten „/“: Die Adresse muss mit http:// oder https:// beginnen, zum Beispiel http://192.168.1.20:8123.
+Adresse, wie im Browser bis zum ersten „/“: Fehler: Abgebrochen, es wurde nichts geändert.
+=====
+LedgeDeck mit Home Assistant verbinden
+
+Das Deck braucht ein „langlebiges Zugriffstoken“. Das ist eine Art Passwort, das nur
+für das Deck gilt und das du in Home Assistant jederzeit wieder löschen kannst.
+
+Am besten legst du dafür zuerst unter „Einstellungen“, „Personen“ einen eigenen
+Benutzer ohne Administratorrechte an und meldest dich mit ihm im Browser an.
+
+  1. Öffne Home Assistant im Browser.
+  2. Klicke unten links auf dein Profilbild.
+  3. Klicke oben auf „Sicherheit“.
+  4. Klicke ganz unten bei „Langlebige Zugriffstoken“ auf „Token erstellen“ und gib
+     als Namen zum Beispiel LedgeDeck ein.
+  5. Kopiere das Token gleich, es wird nur dieses eine Mal angezeigt.
+
+Mit http:// gehen alle Daten, auch das Token, unverschlüsselt durch dein Heimnetz.
+
+Adresse, wie im Browser bis zum ersten „/“: Token für http://127.0.0.1:1 (unsichtbar, einfügen und Eingabetaste): Fehler: Abgebrochen, es wurde nichts geändert.
+=====
+LedgeDeck mit Home Assistant verbinden
+
+Das Deck braucht ein „langlebiges Zugriffstoken“. Das ist eine Art Passwort, das nur
+für das Deck gilt und das du in Home Assistant jederzeit wieder löschen kannst.
+
+Am besten legst du dafür zuerst unter „Einstellungen“, „Personen“ einen eigenen
+Benutzer ohne Administratorrechte an und meldest dich mit ihm im Browser an.
+
+  1. Öffne Home Assistant im Browser.
+  2. Klicke unten links auf dein Profilbild.
+  3. Klicke oben auf „Sicherheit“.
+  4. Klicke ganz unten bei „Langlebige Zugriffstoken“ auf „Token erstellen“ und gib
+     als Namen zum Beispiel LedgeDeck ein.
+  5. Kopiere das Token gleich, es wird nur dieses eine Mal angezeigt.
+
+Mit http:// gehen alle Daten, auch das Token, unverschlüsselt durch dein Heimnetz.
+
+Adresse, wie im Browser bis zum ersten „/“: Token für http://127.0.0.1:1 (unsichtbar, einfügen und Eingabetaste): Die Anmeldung wird geprüft …
+Fehler: Home Assistant ist nicht erreichbar. Prüfe, ob es läuft, ob dieser Rechner im selben Netz ist und ob die Adresse stimmt, auch die Zahl hinter dem Doppelpunkt (meist 8123).
+=====
+LedgeDeck mit Home Assistant verbinden
+
+Das Deck braucht ein „langlebiges Zugriffstoken“. Das ist eine Art Passwort, das nur
+für das Deck gilt und das du in Home Assistant jederzeit wieder löschen kannst.
+
+Am besten legst du dafür zuerst unter „Einstellungen“, „Personen“ einen eigenen
+Benutzer ohne Administratorrechte an und meldest dich mit ihm im Browser an.
+
+  1. Öffne Home Assistant im Browser.
+  2. Klicke unten links auf dein Profilbild.
+  3. Klicke oben auf „Sicherheit“.
+  4. Klicke ganz unten bei „Langlebige Zugriffstoken“ auf „Token erstellen“ und gib
+     als Namen zum Beispiel LedgeDeck ein.
+  5. Kopiere das Token gleich, es wird nur dieses eine Mal angezeigt.
+
+Mit http:// gehen alle Daten, auch das Token, unverschlüsselt durch dein Heimnetz.
+
+Adresse, wie im Browser bis zum ersten „/“: Token für http://ha:8123 (unsichtbar, einfügen und Eingabetaste): Die Anmeldung wird geprüft …
+Fehler: Home Assistant hat das Token abgelehnt. Erstelle ein neues, kopiere es vollständig und starte `ledgedeck setup home-assistant` noch einmal.
+=====
+LedgeDeck mit Home Assistant verbinden
+
+Das Deck braucht ein „langlebiges Zugriffstoken“. Das ist eine Art Passwort, das nur
+für das Deck gilt und das du in Home Assistant jederzeit wieder löschen kannst.
+
+Am besten legst du dafür zuerst unter „Einstellungen“, „Personen“ einen eigenen
+Benutzer ohne Administratorrechte an und meldest dich mit ihm im Browser an.
+
+  1. Öffne Home Assistant im Browser.
+  2. Klicke unten links auf dein Profilbild.
+  3. Klicke oben auf „Sicherheit“.
+  4. Klicke ganz unten bei „Langlebige Zugriffstoken“ auf „Token erstellen“ und gib
+     als Namen zum Beispiel LedgeDeck ein.
+  5. Kopiere das Token gleich, es wird nur dieses eine Mal angezeigt.
+
+Mit http:// gehen alle Daten, auch das Token, unverschlüsselt durch dein Heimnetz.
+
+Adresse, wie im Browser bis zum ersten „/“: Token für http://ha:8123 (unsichtbar, einfügen und Eingabetaste): Das ist kein vollständiges Token. Es besteht aus einer langen Zeile ohne Leerzeichen.
+Token für http://ha:8123 (unsichtbar, einfügen und Eingabetaste): Die Anmeldung wird geprüft …
+
+Fertig. Das Deck kann sich bei Home Assistant 2026.1.0 anmelden.
+`ledgedeck ha list` zeigt, welche Geräte du in die Konfiguration eintragen kannst.
+-> http://ha:8123
+=====
+LedgeDeck mit Home Assistant verbinden
+
+Das Deck braucht ein „langlebiges Zugriffstoken“. Das ist eine Art Passwort, das nur
+für das Deck gilt und das du in Home Assistant jederzeit wieder löschen kannst.
+
+Am besten legst du dafür zuerst unter „Einstellungen“, „Personen“ einen eigenen
+Benutzer ohne Administratorrechte an und meldest dich mit ihm im Browser an.
+
+  1. Öffne Home Assistant im Browser.
+  2. Klicke unten links auf dein Profilbild.
+  3. Klicke oben auf „Sicherheit“.
+  4. Klicke ganz unten bei „Langlebige Zugriffstoken“ auf „Token erstellen“ und gib
+     als Namen zum Beispiel LedgeDeck ein.
+  5. Kopiere das Token gleich, es wird nur dieses eine Mal angezeigt.
+
+Mit http:// gehen alle Daten, auch das Token, unverschlüsselt durch dein Heimnetz.
+
+Adresse (Eingabetaste für http://ha:8123): Fehler: Abgebrochen, es wurde nichts geändert.
+=====
